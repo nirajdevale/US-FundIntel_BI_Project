@@ -1,0 +1,5 @@
+This folder is intentionally empty in the repository.
+
+The analysis uses three fund extracts (US mutual funds, US ETFs, US money market funds) obtained through restricted licensed data which is not available for public view. The raw files are licensed and are not redistributed here.
+
+To reproduce the analysis you need your own licensed extracts with the same fields, loaded into PostgreSQL as raw tables, then run the files in sql/ in numeric order and script/07_regression.py
