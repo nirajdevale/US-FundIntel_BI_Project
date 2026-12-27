@@ -18,3 +18,30 @@ data/
 # Temporary files
 *.log
 .DS_Store
+# Power BI reports containing source data
+*.pbix
+*.pbit
+
+# Local backups
+*.local-backup
+*.temp
+
+# Analysis outputs pending review
+results/
+
+# Data files
+data/
+*.csv
+
+# Credentials
+.env
+.env.*
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Visual Studio
+.vs/
